@@ -1,0 +1,19 @@
+<form action="{{ url_for('predict') }}" method="post">
+
+<select name="song_english" required>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+</select>
+
+<select name="group_solo" required>
+<option value="Solo">Solo</option>
+<option value="Group">Group</option>
+</select>
+
+<input type="number" name="danceability" step="any" placeholder="Danceability" required>
+
+<input type="number" name="energy" step="any" placeholder="Energy" required>
+
+<button type="submit">Predict Points</button>
+
+</form>
